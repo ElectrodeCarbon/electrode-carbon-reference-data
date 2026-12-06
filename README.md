@@ -44,3 +44,8 @@ The full structured dataset is available in CSV format: [`electrode_carbon_lab_s
 ---
 
 *Maintained by [Electrode Carbon](https://electrodecarbon.com) as an open technical reference for battery and supercapacitor researchers.*
+# Lab-Scale Battery & Supercapacitor Carbon Reference Data
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24899886.svg)](https://doi.org/10.5281/zenodo.24899886)
+
+An open reference dataset of typical physical properties, formulation notes...
